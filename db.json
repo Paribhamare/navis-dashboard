@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "id": 1,
+      "date": "2024-01-01",
+      "revenue": 120000,
+      "profit": 30000,
+      "grossMargin": 25,
+      "region": "North America"
+    },
+    {
+      "id": 2,
+      "date": "2024-01-02",
+      "revenue": 115000,
+      "profit": 28000,
+      "grossMargin": 24,
+      "region": "Europe"
+    },
+    {
+      "id": 3,
+      "date": "2024-01-03",
+      "revenue": 130000,
+      "profit": 35000,
+      "grossMargin": 27,
+      "region": "Asia"
+    },
+    {
+      "id": 4,
+      "date": "2024-01-04",
+      "revenue": 125000,
+      "profit": 32000,
+      "grossMargin": 26,
+      "region": "North America"
+    },
+    {
+      "id": 5,
+      "date": "2024-01-05",
+      "revenue": 110000,
+      "profit": 27000,
+      "grossMargin": 24,
+      "region": "Europe"
+    },
+    {
+      "id": 6,
+      "date": "2024-01-06",
+      "revenue": 140000,
+      "profit": 37000,
+      "grossMargin": 26,
+      "region": "Asia"
+    },
+    {
+      "id": 7,
+      "date": "2024-01-07",
+      "revenue": 118000,
+      "profit": 29000,
+      "grossMargin": 25,
+      "region": "North America"
+    },
+    {
+      "id": 8,
+      "date": "2024-01-08",
+      "revenue": 112000,
+      "profit": 26000,
+      "grossMargin": 23,
+      "region": "Europe"
+    },
+    {
+      "id": 9,
+      "date": "2024-01-09",
+      "revenue": 135000,
+      "profit": 36000,
+      "grossMargin": 27,
+      "region": "Asia"
+    },
+    {
+      "id": 10,
+      "date": "2024-01-10",
+      "revenue": 122000,
+      "profit": 31000,
+      "grossMargin": 25,
+      "region": "North America"
+    }
+  ]
+}
